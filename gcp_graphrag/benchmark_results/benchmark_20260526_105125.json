@@ -1,0 +1,367 @@
+{
+  "timestamp": "20260526_105125",
+  "api_url": "http://localhost:8000",
+  "benchmarks_run": [
+    "niah",
+    "beir",
+    "frames",
+    "ragtruth",
+    "ruler",
+    "mmneedle",
+    "fever",
+    "gcp"
+  ],
+  "total_time_s": 198.99504947662354,
+  "results": [
+    {
+      "benchmark": "NIAH",
+      "overall_accuracy": 0.4,
+      "easy_accuracy": 0.0,
+      "medium_accuracy": 0.6666666666666666,
+      "hard_accuracy": 0.0,
+      "cases": [
+        {
+          "query": "What is Harshverdhan Soni's designation at CDAC?",
+          "needle": "Technical Assistant",
+          "difficulty": "easy",
+          "found": false,
+          "f1": 0.0,
+          "context_relevance": 0.21428571428571427,
+          "latency_s": 6.830474615097046,
+          "response": "Query: What is Harshverdhan Soni's designation at CDAC?\n\n────────────────────────────────────────────────────────────\nRelevant content from 7 chunk(s):\n\n[1] IKAIKA_DPR (relevance: 1.000)\nDETAILED PROJ"
+        },
+        {
+          "query": "What is the phone number listed on the visiting card?",
+          "needle": "6000398339",
+          "difficulty": "medium",
+          "found": false,
+          "f1": 0.0,
+          "context_relevance": 0.3055555555555555,
+          "latency_s": 6.660809516906738,
+          "response": "Query: What is the phone number listed on the visiting card?\n\n────────────────────────────────────────────────────────────\nRelevant content from 8 chunk(s):\n\n[1] IKAIKA_DPR (relevance: 1.000)\nDETAILED"
+        },
+        {
+          "query": "Which department handles Quantum and AI at CDAC CINE?",
+          "needle": "Quantum",
+          "difficulty": "medium",
+          "found": true,
+          "f1": 0.004597701149425287,
+          "context_relevance": 0.25,
+          "latency_s": 6.659916400909424,
+          "response": "Query: Which department handles Quantum and AI at CDAC CINE?\n\n────────────────────────────────────────────────────────────\nRelevant content from 7 chunk(s):\n\n[1] Concept Notes on AI Modelling, Big Dat"
+        },
+        {
+          "query": "What is the email domain used at CDAC CINE?",
+          "needle": "cdac.in",
+          "difficulty": "hard",
+          "found": false,
+          "f1": 0.0,
+          "context_relevance": 0.3333333333333333,
+          "latency_s": 6.6099700927734375,
+          "response": "Query: What is the email domain used at CDAC CINE?\n\n────────────────────────────────────────────────────────────\nRelevant content from 8 chunk(s):\n\n[1] Concept Notes on AI Modelling, Big Data Analytic"
+        },
+        {
+          "query": "In which city is IIT Guwahati Research Park located?",
+          "needle": "Guwahati",
+          "difficulty": "medium",
+          "found": true,
+          "f1": 0.004807692307692308,
+          "context_relevance": 0.2638888888888889,
+          "latency_s": 6.650702238082886,
+          "response": "Query: In which city is IIT Guwahati Research Park located?\n\n────────────────────────────────────────────────────────────\nRelevant content from 8 chunk(s):\n\n[1] IKAIKA_DPR (relevance: 1.000)\nDETAILED "
+        }
+      ]
+    },
+    {
+      "benchmark": "BeIR",
+      "avg_retrieval_precision": 0.36666666666666664,
+      "cases": [
+        {
+          "query": "What are drone regulations in India?",
+          "task_type": "fact_retrieval",
+          "keywords": [
+            "drone",
+            "DGCA",
+            "regulation",
+            "UAV"
+          ],
+          "keyword_hits": 0,
+          "retrieval_precision": 0.0,
+          "context_relevance": 0.16666666666666666,
+          "latency_s": 6.606260061264038
+        },
+        {
+          "query": "Who is Harshverdhan Soni?",
+          "task_type": "entity_lookup",
+          "keywords": [
+            "Technical",
+            "Assistant",
+            "CDAC",
+            "Quantum"
+          ],
+          "keyword_hits": 1,
+          "retrieval_precision": 0.25,
+          "context_relevance": 0.25,
+          "latency_s": 6.657578945159912
+        },
+        {
+          "query": "What documents describe AI modelling techniques?",
+          "task_type": "document_retrieval",
+          "keywords": [
+            "AI",
+            "model",
+            "neural",
+            "learning"
+          ],
+          "keyword_hits": 4,
+          "retrieval_precision": 1.0,
+          "context_relevance": 0.2708333333333333,
+          "latency_s": 6.595689535140991
+        },
+        {
+          "query": "Find information about biometrics technology",
+          "task_type": "domain_specific",
+          "keywords": [
+            "biometric",
+            "fingerprint",
+            "recognition"
+          ],
+          "keyword_hits": 1,
+          "retrieval_precision": 0.3333333333333333,
+          "context_relevance": 0.15000000000000002,
+          "latency_s": 6.612653732299805
+        },
+        {
+          "query": "What are the rules for commercial drone operators?",
+          "task_type": "qa",
+          "keywords": [
+            "commercial",
+            "operator",
+            "UAOP",
+            "certificate"
+          ],
+          "keyword_hits": 1,
+          "retrieval_precision": 0.25,
+          "context_relevance": 0.390625,
+          "latency_s": 6.629087448120117
+        }
+      ]
+    },
+    {
+      "benchmark": "FRAMES",
+      "avg_multihop_precision": 0.4444444444444444,
+      "cases": [
+        {
+          "query": "What is the designation and contact number of the technical assistant at CDAC CINE?",
+          "hops": 2,
+          "reasoning_type": "multi_entity",
+          "facts_found": [
+            "Technical Assistant"
+          ],
+          "hop_precision": 0.5,
+          "faithfulness": 0.92018779342723,
+          "latency_s": 6.5849289894104
+        },
+        {
+          "query": "What type of drones require Remote ID and what is the weight threshold?",
+          "hops": 2,
+          "reasoning_type": "numerical",
+          "facts_found": [
+            "Remote ID"
+          ],
+          "hop_precision": 0.5,
+          "faithfulness": 0.924187725631769,
+          "latency_s": 6.601248741149902
+        },
+        {
+          "query": "What organisation does Harshverdhan Soni work for and what technology does his department focus on?",
+          "hops": 2,
+          "reasoning_type": "entity_linking",
+          "facts_found": [
+            "AI"
+          ],
+          "hop_precision": 0.3333333333333333,
+          "faithfulness": 0.8975409836065573,
+          "latency_s": 6.599440574645996
+        }
+      ]
+    },
+    {
+      "benchmark": "RAGTruth",
+      "avg_faithfulness": 0.9246798986092128,
+      "avg_hallucination_rate": 0.07532010139078714,
+      "cases": [
+        {
+          "query": "What are the exact drone weight categories in India?",
+          "description": "Weight category facts",
+          "hallucination_rate": 0.0845771144278607,
+          "trap_rate": 0.0,
+          "traps_triggered": [],
+          "grounded_found": [
+            "micro",
+            "250g",
+            "small",
+            "medium",
+            "large"
+          ],
+          "faithfulness": 0.9154228855721394,
+          "latency_s": 6.603567361831665
+        },
+        {
+          "query": "What is Harshverdhan Soni's email address?",
+          "description": "Contact fact with traps",
+          "hallucination_rate": 0.07553956834532374,
+          "trap_rate": 0.0,
+          "traps_triggered": [],
+          "grounded_found": [],
+          "faithfulness": 0.9244604316546763,
+          "latency_s": 6.650110960006714
+        },
+        {
+          "query": "Tell me about the features of CDAC's AI toolkit for nurses",
+          "description": "Domain fact verification",
+          "hallucination_rate": 0.06584362139917696,
+          "trap_rate": 0.0,
+          "traps_triggered": [],
+          "grounded_found": [
+            "AI",
+            "nurse",
+            "nursing",
+            "toolkit",
+            "education"
+          ],
+          "faithfulness": 0.934156378600823,
+          "latency_s": 6.62512993812561
+        }
+      ]
+    },
+    {
+      "benchmark": "RULER",
+      "avg_recall": 0.08333333333333333,
+      "cases": [
+        {
+          "query": "List all contact details for Harshverdhan Soni",
+          "task": "aggregation",
+          "needles_found": [],
+          "recall": 0.0,
+          "context_relevance": 0.09523809523809523,
+          "latency_s": 6.621565341949463
+        },
+        {
+          "query": "What drone categories exist and what are their weight ranges?",
+          "task": "multi_retrieval",
+          "needles_found": [],
+          "recall": 0.0,
+          "context_relevance": 0.21296296296296294,
+          "latency_s": 6.606226682662964
+        },
+        {
+          "query": "Where is CDAC CINE located and what are its research focus areas?",
+          "task": "multi_hop",
+          "needles_found": [
+            "AI"
+          ],
+          "recall": 0.25,
+          "context_relevance": 0.375,
+          "latency_s": 6.65303635597229
+        }
+      ]
+    },
+    {
+      "benchmark": "MMNeedle",
+      "avg_mm_precision": 0.3333333333333333,
+      "cases": [
+        {
+          "query": "What information is on the visiting card front?",
+          "modality": "image_ocr",
+          "mm_retrieved": true,
+          "facts_found": [
+            "Harshverdhan",
+            "Technical"
+          ],
+          "precision": 0.6666666666666666,
+          "latency_s": 6.606076002120972
+        },
+        {
+          "query": "What organization logo appears on the visiting card?",
+          "modality": "image_ocr",
+          "mm_retrieved": false,
+          "facts_found": [],
+          "precision": 0.0,
+          "latency_s": 6.630148649215698
+        },
+        {
+          "query": "What text appears on the back of the visiting card?",
+          "modality": "image_ocr",
+          "mm_retrieved": true,
+          "facts_found": [
+            "AI"
+          ],
+          "precision": 0.3333333333333333,
+          "latency_s": 6.6203508377075195
+        }
+      ]
+    },
+    {
+      "benchmark": "FEVER",
+      "accuracy": 0.4,
+      "correct": 2,
+      "total": 5,
+      "cases": [
+        {
+          "claim": "Harshverdhan Soni works as a Technical Assistant at CDAC",
+          "true_label": "SUPPORTED",
+          "predicted_label": "REFUTED",
+          "correct": false,
+          "evidence_found": [],
+          "faithfulness": 0.87890625,
+          "latency_s": 6.605149745941162
+        },
+        {
+          "claim": "Drones below 250g require Remote ID in India",
+          "true_label": "REFUTED",
+          "predicted_label": "REFUTED",
+          "correct": true,
+          "evidence_found": [],
+          "faithfulness": 0.9049429657794676,
+          "latency_s": 6.605694532394409
+        },
+        {
+          "claim": "Commercial drones in India need a UAOP certificate",
+          "true_label": "SUPPORTED",
+          "predicted_label": "REFUTED",
+          "correct": false,
+          "evidence_found": [
+            "commercial"
+          ],
+          "faithfulness": 0.9156626506024097,
+          "latency_s": 6.661036729812622
+        },
+        {
+          "claim": "CDAC CINE is located in Mumbai",
+          "true_label": "REFUTED",
+          "predicted_label": "REFUTED",
+          "correct": true,
+          "evidence_found": [],
+          "faithfulness": 0.9322033898305084,
+          "latency_s": 6.64676570892334
+        },
+        {
+          "claim": "Agricultural drones can operate in Green Zones without permission",
+          "true_label": "SUPPORTED",
+          "predicted_label": "REFUTED",
+          "correct": false,
+          "evidence_found": [],
+          "faithfulness": 0.9157088122605364,
+          "latency_s": 6.658802509307861
+        }
+      ]
+    },
+    {
+      "benchmark": "GCP_Metrics",
+      "avg_budget_adherence": 0.7189198079157869,
+      "avg_context_reduction": 0.0,
+      "avg_graph_density": 0.39285714285714285
+    }
+  ]
+}
